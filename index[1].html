@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3D Render Portfolio</title>
+    <!-- Import modern Google fonts to elevate typography. Poppins is used for
+         headings and Inter for body text. Preconnects help speed up font
+         loading by establishing early connections to Google’s servers. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation bar -->
+    <header class="navbar">
+      <div class="nav-container">
+        <div class="logo">TreeOfLife&nbsp;GFX</div>
+        <nav class="nav-links">
+          <a href="#hero">Home</a>
+          <a href="#works">Works</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="button-primary">Get in Touch</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <h1>Creating Immersive 3D Worlds</h1>
+        <p>
+          I’m a 3D render artist specialising in <strong>Roblox thumbnails</strong> and
+          other digital experiences. Let’s turn your ideas into breathtaking
+          visuals.
+        </p>
+        <a href="#works" class="button-secondary">View Portfolio</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero.png" alt="Abstract 3D swirl" />
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="section-header reveal">
+        <h2>What I Offer</h2>
+        <p>Delivering quality renders with precision and speed.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-item reveal">
+          <div class="feature-icon">🎨</div>
+          <h3>Diverse Renders</h3>
+          <p>
+            From Roblox thumbnails to custom 3D illustrations, I bring your
+            vision to life.
+          </p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon">⚡</div>
+          <h3>Fast Turnaround</h3>
+          <p>
+            Quick delivery without compromising on detail. Need something
+            urgently? I’ve got you covered.
+          </p>
+        </div>
+        <div class="feature-item reveal">
+          <div class="feature-icon">💬</div>
+          <h3>Client Collaboration</h3>
+          <p>
+            I work closely with you throughout the process, ensuring revisions
+            and feedback shape the final product.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="about-content reveal">
+        <h2>About Me</h2>
+        <p>
+          Hi! I’m an artist who loves crafting detailed 3D scenes and
+          thumbnails. With a background in digital art and a passion for
+          storytelling, I aim to create visuals that not only look stunning but
+          also resonate with your audience.
+        </p>
+        <p>
+          When I’m not rendering Roblox worlds, I experiment with different
+          styles and software to push the boundaries of what’s possible in 3D
+          art.
+        </p>
+      </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools">
+      <div class="section-header reveal">
+        <h2>Tools &amp; Software</h2>
+        <p>Powerful tools to bring concepts to reality.</p>
+      </div>
+      <div class="tools-grid">
+        <div class="tool-item reveal">
+          <div class="tool-icon">🌀</div>
+          <h4>Blender</h4>
+          <p>I craft detailed, visually stunning scenes in Blender so that your project can have the right visuals to get started!</p>
+        </div>
+        <div class="tool-item reveal">
+          <div class="tool-icon">🤖</div>
+          <h4>Roblox Studio</h4>
+          <p>I make sure to take the proper textures, accessories, etc from roblox studio whenever needed in any commission.</p>
+        </div>
+        <div class="tool-item reveal">
+          <div class="tool-icon">🖌️</div>
+          <h4>Photoshop</h4>
+          <p>Editing and post‑processing to ensure each render shines.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="works">
+      <div class="section-header reveal">
+        <h2>Portfolio</h2>
+        <p>Here are some highlights from my recent projects.</p>
+      </div>
+      <!-- Slider container for portfolio works -->
+      <div class="works-slider">
+        <div class="slider-track">
+          <!-- Slides will be injected dynamically via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="contact-content reveal">
+        <h2>Let’s Work Together</h2>
+        <p>
+          Ready to start your next project? Reach out and let’s discuss how we
+          can create something amazing together.
+        </p>
+        <a href="mailto:example@example.com" class="button-primary">Send an Email</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© <!-- The current year will be filled by JavaScript --> <span id="year"></span> Your Name. All rights reserved.</p>
+    </footer>
+
+    <!-- Image Modal -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <button class="modal-close" aria-label="Close">&times;</button>
+        <img id="modal-image" src="" alt="" />
+        <h3 id="modal-title"></h3>
+        <p id="modal-description"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
